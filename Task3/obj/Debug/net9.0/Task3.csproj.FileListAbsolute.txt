@@ -1,0 +1,14 @@
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/bin/Debug/net9.0/Task3
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/bin/Debug/net9.0/Task3.deps.json
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/bin/Debug/net9.0/Task3.runtimeconfig.json
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/bin/Debug/net9.0/Task3.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/bin/Debug/net9.0/Task3.pdb
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.AssemblyInfoInputs.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.AssemblyInfo.cs
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.csproj.CoreCompileInputs.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/refint/Task3.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.pdb
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/Task3.genruntimeconfig.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task3/obj/Debug/net9.0/ref/Task3.dll

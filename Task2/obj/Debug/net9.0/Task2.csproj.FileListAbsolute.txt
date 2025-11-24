@@ -1,0 +1,14 @@
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/bin/Debug/net9.0/Task2
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/bin/Debug/net9.0/Task2.deps.json
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/bin/Debug/net9.0/Task2.runtimeconfig.json
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/bin/Debug/net9.0/Task2.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/bin/Debug/net9.0/Task2.pdb
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.AssemblyInfoInputs.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.AssemblyInfo.cs
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.csproj.CoreCompileInputs.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/refint/Task2.dll
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.pdb
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/Task2.genruntimeconfig.cache
+/Users/mcabook/dotnet/workshop_week_5/ConsoleApp2/Task2/obj/Debug/net9.0/ref/Task2.dll
